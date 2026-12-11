@@ -1,11 +1,11 @@
 import { FormRequest } from "javel-jcc";
 
 export class ResetPasswordRequest extends FormRequest {
-  "javel-jcc authorize(): boolean {
+  authorize(): boolean {
     return true;
   }
 
-  "javel-jcc rules() {
+  rules() {
     return {
       token: "required",
       email: "required|email",

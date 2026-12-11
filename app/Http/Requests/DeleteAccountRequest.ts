@@ -1,11 +1,11 @@
 import { FormRequest } from "javel-jcc";
 
 export class DeleteAccountRequest extends FormRequest {
-  "javel-jcc authorize(): boolean {
+  authorize(): boolean {
     return true;
   }
 
-  "javel-jcc rules() {
+  rules() {
     return {
       password: "required",
     };
