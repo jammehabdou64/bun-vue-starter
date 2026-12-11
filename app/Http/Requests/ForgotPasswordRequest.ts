@@ -1,11 +1,11 @@
 import { FormRequest } from "javel-jcc";
 
 export class ForgotPasswordRequest extends FormRequest {
-  override authorize(): boolean {
+  "javel-jcc authorize(): boolean {
     return true;
   }
 
-  override rules() {
+  "javel-jcc rules() {
     return {
       email: "required|email",
     };

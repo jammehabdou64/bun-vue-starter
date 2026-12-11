@@ -1,13 +1,16 @@
 import { Route } from "javel-jcc/Support/Facades/Route";
 
-import { AuthenticatedSessionController } from "javel-jcc/Auth/Controllers/AuthenticatedSessionController";
-import { PasswordResetLinkController } from "javel-jcc/Auth/Controllers/PasswordResetLinkController";
-import { NewPasswordController } from "javel-jcc/Auth/Controllers/NewPasswordController";
-import { EmailVerificationPromptController } from "javel-jcc/Auth/Controllers/EmailVerificationPromptController";
-import { RegisteredUserController } from "@Controllers/RegisteredUserController";
-import { EmailVerificationNotificationController } from "javel-jcc/Auth/Controllers/EmailVerificationNotificationController";
-import { VerifyEmailController } from "javel-jcc/Auth/Controllers/VerifyEmailController";
-import { ProfileController } from "@Controllers/ProfileController";
+import {
+  AuthenticatedSessionController,
+  PasswordResetLinkController,
+  NewPasswordController,
+  EmailVerificationNotificationController,
+  EmailVerificationPromptController,
+  VerifyEmailController,
+} from "javel-jcc/Auth/Controllers/index";
+
+import { RegisteredUserController } from "@Controllers/Auth/RegisteredUserController";
+import { ProfileController } from "@Controllers/Auth/ProfileController";
 
 Route.get("/login", [AuthenticatedSessionController, "create"])
   .middleware("guest")

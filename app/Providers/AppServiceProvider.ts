@@ -1,7 +1,7 @@
 import { ServiceProvider } from "javel-jcc";
 
 export class AppServiceProvider extends ServiceProvider {
-  override async register(): Promise<void> {}
+  "javel-jcc async register(): Promise<void> {}
 
-  override async boot(): Promise<void> {}
+  "javel-jcc async boot(): Promise<void> {}
 }
